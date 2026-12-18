@@ -6,6 +6,8 @@
 
 [Author manuscript](https://gem-dot.github.io/assets/robio-manuscript.pdf) · [Conference program](https://www.robio2026.org/ROBIO2026-Program.pdf#page=33) · [Figures](https://gem-dot.github.io/robio.html) · [BibTeX](citation.bib)
 
+[Exoskeleton simulation and controller evaluation](https://github.com/gem-dot/Bilateral-Exoskeleton-Control) · Estimating intent from delayed signals
+
 ## What if the foot lands after the muscle signal arrives?
 
 Across 60 randomized simulations, fusing muscle activity and plantar pressure reduced tracking RMSE by **12.16%** relative to sEMG alone and **6.07%** relative to pressure alone.
